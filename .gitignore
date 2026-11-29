@@ -1,1 +1,36 @@
-*.xpr
+#The only part of the project that used AI
+
+# Vivado auto-generated project folders
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.tmp/
+.Xil/
+
+# Vivado logs, journals, and build artifacts
+*.jou
+*.log
+*.str
+*.dmp
+*.bit
+*.bin
+*.dcp
+vivado*.backup.*
+webtalk*
+usage_statistics_webtalk.*
+
+# GHDL & GTKWave simulation outputs
+*.cf
+*.o
+*.ghw
+*.vcd
+*.fst
+tb_*
+!tb_*.vhd
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
